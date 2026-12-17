@@ -1,0 +1,19 @@
+check_id,severity,area,title,message_to_site
+EC01,Critical,Consent and eligibility,Screening done before consent,Screening is dated before consent. Please confirm both dates.
+EC02,Critical,Consent and eligibility,Randomized outside the age limits,The protocol allows ages 18 to 75. Please confirm the age.
+EC03,Critical,Dosing,Dosed before randomization,The first dose is dated before randomization. Please confirm both dates.
+EC04,Minor,Visits,Visit outside its window,The visit is outside its allowed window. Please confirm the date.
+EC05,Major,Visits,Expected visit missing,This visit was due and has no data. Please enter it or mark it missed.
+EC06,Major,Visits,Visits out of order,This visit is dated before the one it should follow. Please confirm the date.
+EC07,Major,Safety,Adverse event ends before it starts,The end date is before the start date. Please confirm both.
+EC08,Major,Safety,Adverse event outcome and end date conflict,The outcome and end date do not agree. Please correct one.
+EC09,Critical,Safety,Serious event with no causality,Please record whether the event is related to study drug.
+EC10,Major,Vitals and labs,Blood pressure values swapped,Diastolic is higher than systolic. Please check the source.
+EC11,Major,Vitals and labs,Weight changed more than 15%,Weight is more than 15% off the usual for this subject. Please check the value and unit.
+EC12,Minor,Vitals and labs,Two results for one lab test,Two results were sent for one test at one visit. Please confirm which is right.
+EC13,Minor,Vitals and labs,Lab date does not match the visit,The sample date and visit date differ. Please confirm both.
+EC14,Critical,Safety,High liver test with no adverse event,ALT or AST is over 3 times the upper limit with no adverse event. Please review.
+EC15,Critical,Dosing,Randomization system does not match the site,The randomization system and the site record do not agree. Please review.
+EC16,Critical,Safety,Left for an adverse event that is not recorded,"The subject left because of an adverse event, but none shows the drug was stopped. Please enter it."
+EC17,Major,Dosing,Dosing recorded after leaving the study,The last dose is after the subject left. Please confirm both dates.
+EC18,Major,Vitals and labs,Visit happened but no lab results,No lab results were received for this visit. Please confirm a sample was sent.

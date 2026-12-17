@@ -1,0 +1,88 @@
+query_id,check_id,severity,site,subject,visit,finding,message_to_site
+1,EC01,Critical,106,PSO201-106-003,,"Screening 2026-09-08, consent 2026-09-10",Screening is dated before consent. Please confirm both dates.
+2,EC01,Critical,106,PSO201-106-010,,"Screening 2026-07-09, consent 2026-07-10",Screening is dated before consent. Please confirm both dates.
+3,EC01,Critical,110,PSO201-110-010,,"Screening 2026-04-02, consent 2026-04-05",Screening is dated before consent. Please confirm both dates.
+4,EC02,Critical,106,PSO201-106-022,,Age 17,The protocol allows ages 18 to 75. Please confirm the age.
+5,EC02,Critical,110,PSO201-110-017,,Age 17,The protocol allows ages 18 to 75. Please confirm the age.
+6,EC03,Critical,106,PSO201-106-020,,"First dose 2026-03-16, randomized 2026-03-18",The first dose is dated before randomization. Please confirm both dates.
+7,EC03,Critical,110,PSO201-110-003,,"First dose 2026-04-29, randomized 2026-05-01",The first dose is dated before randomization. Please confirm both dates.
+8,EC04,Minor,103,PSO201-103-013,WEEK 8,"Day 63, expected day 57 plus or minus 3",The visit is outside its allowed window. Please confirm the date.
+9,EC04,Minor,104,PSO201-104-005,WEEK 8,"Day 25, expected day 57 plus or minus 3",The visit is outside its allowed window. Please confirm the date.
+10,EC04,Minor,105,PSO201-105-011,WEEK 8,"Day 24, expected day 57 plus or minus 3",The visit is outside its allowed window. Please confirm the date.
+11,EC04,Minor,106,PSO201-106-006,WEEK 8,"Day 64, expected day 57 plus or minus 3",The visit is outside its allowed window. Please confirm the date.
+12,EC04,Minor,106,PSO201-106-007,WEEK 8,"Day 64, expected day 57 plus or minus 3",The visit is outside its allowed window. Please confirm the date.
+13,EC04,Minor,106,PSO201-106-012,WEEK 8,"Day 23, expected day 57 plus or minus 3",The visit is outside its allowed window. Please confirm the date.
+14,EC04,Minor,106,PSO201-106-017,WEEK 8,"Day 63, expected day 57 plus or minus 3",The visit is outside its allowed window. Please confirm the date.
+15,EC04,Minor,106,PSO201-106-021,WEEK 8,"Day 65, expected day 57 plus or minus 3",The visit is outside its allowed window. Please confirm the date.
+16,EC04,Minor,106,PSO201-106-023,WEEK 8,"Day 64, expected day 57 plus or minus 3",The visit is outside its allowed window. Please confirm the date.
+17,EC04,Minor,108,PSO201-108-003,WEEK 8,"Day 65, expected day 57 plus or minus 3",The visit is outside its allowed window. Please confirm the date.
+18,EC04,Minor,108,PSO201-108-007,WEEK 8,"Day 66, expected day 57 plus or minus 3",The visit is outside its allowed window. Please confirm the date.
+19,EC04,Minor,110,PSO201-110-013,WEEK 8,"Day 62, expected day 57 plus or minus 3",The visit is outside its allowed window. Please confirm the date.
+20,EC05,Major,101,PSO201-101-002,WEEK 4,Due 2026-07-06,This visit was due and has no data. Please enter it or mark it missed.
+21,EC05,Major,102,PSO201-102-011,WEEK 8,Due 2026-10-21,This visit was due and has no data. Please enter it or mark it missed.
+22,EC05,Major,103,PSO201-103-001,WEEK 4,Due 2026-04-10,This visit was due and has no data. Please enter it or mark it missed.
+23,EC05,Major,103,PSO201-103-010,WEEK 4,Due 2026-05-22,This visit was due and has no data. Please enter it or mark it missed.
+24,EC05,Major,103,PSO201-103-014,WEEK 4,Due 2026-06-30,This visit was due and has no data. Please enter it or mark it missed.
+25,EC05,Major,103,PSO201-103-021,WEEK 8,Due 2026-10-09,This visit was due and has no data. Please enter it or mark it missed.
+26,EC05,Major,106,PSO201-106-011,WEEK 4,Due 2026-03-17,This visit was due and has no data. Please enter it or mark it missed.
+27,EC06,Major,104,PSO201-104-005,WEEK 8,2026-02-27 is before WEEK 4 on 2026-03-05,This visit is dated before the one it should follow. Please confirm the date.
+28,EC06,Major,105,PSO201-105-011,WEEK 8,2026-06-18 is before WEEK 4 on 2026-06-22,This visit is dated before the one it should follow. Please confirm the date.
+29,EC06,Major,106,PSO201-106-012,WEEK 8,2026-04-02 is before WEEK 4 on 2026-04-10,This visit is dated before the one it should follow. Please confirm the date.
+30,EC07,Major,106,PSO201-106-013,,"Headache: started 2026-05-18, ended 2026-05-09",The end date is before the start date. Please confirm both.
+31,EC07,Major,106,PSO201-106-014,,"Headache: started 2026-06-28, ended 2026-06-26",The end date is before the start date. Please confirm both.
+32,EC07,Major,106,PSO201-106-024,,"Headache: started 2026-04-21, ended 2026-04-14",The end date is before the start date. Please confirm both.
+33,EC07,Major,110,PSO201-110-006,,"Headache: started 2026-06-01, ended 2026-05-30",The end date is before the start date. Please confirm both.
+34,EC08,Major,101,PSO201-101-023,,"Headache: NOT RECOVERED/NOT RESOLVED, end date 2026-04-09",The outcome and end date do not agree. Please correct one.
+35,EC08,Major,102,PSO201-102-012,,"Headache: RECOVERED/RESOLVED, end date blank",The outcome and end date do not agree. Please correct one.
+36,EC08,Major,103,PSO201-103-011,,"Headache: NOT RECOVERED/NOT RESOLVED, end date 2026-03-24",The outcome and end date do not agree. Please correct one.
+37,EC08,Major,103,PSO201-103-015,,"Headache: NOT RECOVERED/NOT RESOLVED, end date 2026-04-08",The outcome and end date do not agree. Please correct one.
+38,EC08,Major,104,PSO201-104-001,,"Headache: RECOVERED/RESOLVED, end date blank",The outcome and end date do not agree. Please correct one.
+39,EC08,Major,108,PSO201-108-009,,"Headache: RECOVERED/RESOLVED, end date blank",The outcome and end date do not agree. Please correct one.
+40,EC09,Critical,101,PSO201-101-022,,Pneumonia started 2026-10-24,Please record whether the event is related to study drug.
+41,EC09,Critical,105,PSO201-105-014,,Pneumonia started 2026-07-13,Please record whether the event is related to study drug.
+42,EC09,Critical,108,PSO201-108-013,,Pneumonia started 2026-05-22,Please record whether the event is related to study drug.
+43,EC10,Major,102,PSO201-102-017,WEEK 12,"Systolic 78, diastolic 117",Diastolic is higher than systolic. Please check the source.
+44,EC10,Major,105,PSO201-105-015,WEEK 2,"Systolic 81, diastolic 121",Diastolic is higher than systolic. Please check the source.
+45,EC10,Major,106,PSO201-106-009,SCREENING,"Systolic 78, diastolic 126",Diastolic is higher than systolic. Please check the source.
+46,EC10,Major,107,PSO201-107-002,WEEK 4,"Systolic 85, diastolic 130",Diastolic is higher than systolic. Please check the source.
+47,EC10,Major,109,PSO201-109-005,WEEK 2,"Systolic 90, diastolic 105",Diastolic is higher than systolic. Please check the source.
+48,EC11,Major,101,PSO201-101-011,WEEK 8,"158.5 kg, usually about 71.8 kg",Weight is more than 15% off the usual for this subject. Please check the value and unit.
+49,EC11,Major,101,PSO201-101-025,WEEK 4,"226.8 kg, usually about 103.5 kg",Weight is more than 15% off the usual for this subject. Please check the value and unit.
+50,EC11,Major,102,PSO201-102-016,WEEK 4,"183.5 kg, usually about 83.4 kg",Weight is more than 15% off the usual for this subject. Please check the value and unit.
+51,EC11,Major,103,PSO201-103-008,WEEK 8,"177.9 kg, usually about 80.4 kg",Weight is more than 15% off the usual for this subject. Please check the value and unit.
+52,EC11,Major,103,PSO201-103-022,WEEK 4,"197.3 kg, usually about 88.3 kg",Weight is more than 15% off the usual for this subject. Please check the value and unit.
+53,EC11,Major,106,PSO201-106-015,WEEK 8,"171.1 kg, usually about 77.9 kg",Weight is more than 15% off the usual for this subject. Please check the value and unit.
+54,EC11,Major,106,PSO201-106-019,WEEK 4,"178.3 kg, usually about 79.6 kg",Weight is more than 15% off the usual for this subject. Please check the value and unit.
+55,EC11,Major,107,PSO201-107-006,WEEK 4,"224.3 kg, usually about 101.2 kg",Weight is more than 15% off the usual for this subject. Please check the value and unit.
+56,EC12,Minor,102,PSO201-102-004,WEEK 4,HGB: 14.4 and 13.8,Two results were sent for one test at one visit. Please confirm which is right.
+57,EC12,Minor,103,PSO201-103-020,WEEK 8,HGB: 14.5 and 13.9,Two results were sent for one test at one visit. Please confirm which is right.
+58,EC12,Minor,106,PSO201-106-001,WEEK 8,HGB: 15.8 and 15.2,Two results were sent for one test at one visit. Please confirm which is right.
+59,EC12,Minor,109,PSO201-109-010,WEEK 2,HGB: 15 and 14.4,Two results were sent for one test at one visit. Please confirm which is right.
+60,EC13,Minor,101,PSO201-101-001,WEEK 16,"Lab 2026-07-10, visit 2026-07-09",The sample date and visit date differ. Please confirm both.
+61,EC13,Minor,101,PSO201-101-024,WEEK 12,"Lab 2026-11-13, visit 2026-11-10",The sample date and visit date differ. Please confirm both.
+62,EC13,Minor,102,PSO201-102-002,WEEK 2,"Lab 2026-08-13, visit 2026-08-11",The sample date and visit date differ. Please confirm both.
+63,EC13,Minor,102,PSO201-102-010,WEEK 4,"Lab 2026-05-07, visit 2026-05-04",The sample date and visit date differ. Please confirm both.
+64,EC13,Minor,103,PSO201-103-018,WEEK 4,"Lab 2026-04-02, visit 2026-04-01",The sample date and visit date differ. Please confirm both.
+65,EC13,Minor,104,PSO201-104-005,WEEK 8,"Lab 2026-04-03, visit 2026-02-27",The sample date and visit date differ. Please confirm both.
+66,EC13,Minor,105,PSO201-105-011,WEEK 8,"Lab 2026-07-24, visit 2026-06-18",The sample date and visit date differ. Please confirm both.
+67,EC13,Minor,106,PSO201-106-012,WEEK 8,"Lab 2026-05-04, visit 2026-04-02",The sample date and visit date differ. Please confirm both.
+68,EC14,Critical,101,PSO201-101-003,WEEK 8,"ALT 215, 5.4 times the upper limit",ALT or AST is over 3 times the upper limit with no adverse event. Please review.
+69,EC14,Critical,103,PSO201-103-003,WEEK 8,"ALT 148, 3.7 times the upper limit",ALT or AST is over 3 times the upper limit with no adverse event. Please review.
+70,EC14,Critical,105,PSO201-105-002,WEEK 8,"ALT 140, 3.5 times the upper limit",ALT or AST is over 3 times the upper limit with no adverse event. Please review.
+71,EC14,Critical,110,PSO201-110-018,WEEK 8,"ALT 179, 4.5 times the upper limit",ALT or AST is over 3 times the upper limit with no adverse event. Please review.
+72,EC15,Critical,102,PSO201-102-003,,"Assigned Study Drug 30 mg, given Study Drug 15 mg",The randomization system and the site record do not agree. Please review.
+73,EC15,Critical,105,PSO201-105-008,,"Assigned Study Drug 30 mg, given Study Drug 15 mg",The randomization system and the site record do not agree. Please review.
+74,EC15,Critical,105,PSO201-105-016,,"Assigned Study Drug 15 mg, given Study Drug 30 mg",The randomization system and the site record do not agree. Please review.
+75,EC15,Critical,109,PSO201-109-002,,"Randomized 2026-03-11 in IRT, 2026-03-12 at site",The randomization system and the site record do not agree. Please review.
+76,EC15,Critical,109,PSO201-109-007,,"Assigned Study Drug 30 mg, given Study Drug 15 mg",The randomization system and the site record do not agree. Please review.
+77,EC16,Critical,108,PSO201-108-005,,Left on 2026-04-22,"The subject left because of an adverse event, but none shows the drug was stopped. Please enter it."
+78,EC16,Critical,110,PSO201-110-007,,Left on 2026-10-16,"The subject left because of an adverse event, but none shows the drug was stopped. Please enter it."
+79,EC17,Major,103,PSO201-103-004,,"Last dose 2026-05-31, left 2026-05-24",The last dose is after the subject left. Please confirm both dates.
+80,EC17,Major,103,PSO201-103-012,,"Last dose 2026-08-06, left 2026-07-29",The last dose is after the subject left. Please confirm both dates.
+81,EC17,Major,105,PSO201-105-012,,"Last dose 2026-09-29, left 2026-09-25",The last dose is after the subject left. Please confirm both dates.
+82,EC18,Major,101,PSO201-101-018,WEEK 12,Visit on 2026-08-14,No lab results were received for this visit. Please confirm a sample was sent.
+83,EC18,Major,102,PSO201-102-018,WEEK 4,Visit on 2026-09-07,No lab results were received for this visit. Please confirm a sample was sent.
+84,EC18,Major,103,PSO201-103-009,WEEK 16,Visit on 2026-09-01,No lab results were received for this visit. Please confirm a sample was sent.
+85,EC18,Major,104,PSO201-104-004,WEEK 12,Visit on 2026-08-10,No lab results were received for this visit. Please confirm a sample was sent.
+86,EC18,Major,104,PSO201-104-011,WEEK 2,Visit on 2026-10-13,No lab results were received for this visit. Please confirm a sample was sent.
+87,EC18,Major,108,PSO201-108-006,WEEK 2,Visit on 2026-09-02,No lab results were received for this visit. Please confirm a sample was sent.

@@ -1,0 +1,88 @@
+error_id,check_id,SUBJID,VISIT,what_was_planted
+101-001,EC13,101-001,WEEK 16,Lab date differs from visit date
+101-002,EC05,101-002,WEEK 4,Visit missing
+101-003,EC14,101-003,WEEK 8,High ALT with no adverse event
+101-011,EC11,101-011,WEEK 8,Pounds entered as kilograms
+101-018,EC18,101-018,WEEK 12,No lab results received
+101-022,EC09,101-022,,Serious event with no causality
+101-023,EC08,101-023,,Marked not recovered but has an end date
+101-024,EC13,101-024,WEEK 12,Lab date differs from visit date
+101-025,EC11,101-025,WEEK 4,Pounds entered as kilograms
+102-002,EC13,102-002,WEEK 2,Lab date differs from visit date
+102-003,EC15,102-003,,Dose given is not the dose assigned
+102-004,EC12,102-004,WEEK 4,Two results for one test
+102-010,EC13,102-010,WEEK 4,Lab date differs from visit date
+102-011,EC05,102-011,WEEK 8,Visit missing
+102-012,EC08,102-012,,Marked recovered with no end date
+102-016,EC11,102-016,WEEK 4,Pounds entered as kilograms
+102-017,EC10,102-017,WEEK 12,Systolic and diastolic swapped
+102-018,EC18,102-018,WEEK 4,No lab results received
+103-001,EC05,103-001,WEEK 4,Visit missing
+103-003,EC14,103-003,WEEK 8,High ALT with no adverse event
+103-004,EC17,103-004,,Dosing recorded after the subject left
+103-008,EC11,103-008,WEEK 8,Pounds entered as kilograms
+103-009,EC18,103-009,WEEK 16,No lab results received
+103-010,EC05,103-010,WEEK 4,Visit missing
+103-011,EC08,103-011,,Marked not recovered but has an end date
+103-012,EC17,103-012,,Dosing recorded after the subject left
+103-013,EC04,103-013,WEEK 8,Visit outside its window
+103-014,EC05,103-014,WEEK 4,Visit missing
+103-015,EC08,103-015,,Marked not recovered but has an end date
+103-018,EC13,103-018,WEEK 4,Lab date differs from visit date
+103-020,EC12,103-020,WEEK 8,Two results for one test
+103-021,EC05,103-021,WEEK 8,Visit missing
+103-022,EC11,103-022,WEEK 4,Pounds entered as kilograms
+104-001,EC08,104-001,,Marked recovered with no end date
+104-004,EC18,104-004,WEEK 12,No lab results received
+104-005,EC06,104-005,WEEK 8,Visit date typed too early
+104-005,EC04,104-005,WEEK 8,Same typo also breaks the visit window
+104-005,EC13,104-005,WEEK 8,Same typo also breaks the lab date match
+104-011,EC18,104-011,WEEK 2,No lab results received
+105-002,EC14,105-002,WEEK 8,High ALT with no adverse event
+105-008,EC15,105-008,,Dose given is not the dose assigned
+105-011,EC06,105-011,WEEK 8,Visit date typed too early
+105-011,EC04,105-011,WEEK 8,Same typo also breaks the visit window
+105-011,EC13,105-011,WEEK 8,Same typo also breaks the lab date match
+105-012,EC17,105-012,,Dosing recorded after the subject left
+105-014,EC09,105-014,,Serious event with no causality
+105-015,EC10,105-015,WEEK 2,Systolic and diastolic swapped
+105-016,EC15,105-016,,Dose given is not the dose assigned
+106-001,EC12,106-001,WEEK 8,Two results for one test
+106-003,EC01,106-003,,Consent dated after screening
+106-006,EC04,106-006,WEEK 8,Visit outside its window
+106-007,EC04,106-007,WEEK 8,Visit outside its window
+106-009,EC10,106-009,SCREENING,Systolic and diastolic swapped
+106-010,EC01,106-010,,Consent dated after screening
+106-011,EC05,106-011,WEEK 4,Visit missing
+106-012,EC06,106-012,WEEK 8,Visit date typed too early
+106-012,EC04,106-012,WEEK 8,Same typo also breaks the visit window
+106-012,EC13,106-012,WEEK 8,Same typo also breaks the lab date match
+106-013,EC07,106-013,,Event ends before it starts
+106-014,EC07,106-014,,Event ends before it starts
+106-015,EC11,106-015,WEEK 8,Pounds entered as kilograms
+106-017,EC04,106-017,WEEK 8,Visit outside its window
+106-019,EC11,106-019,WEEK 4,Pounds entered as kilograms
+106-020,EC03,106-020,,First dose before randomization
+106-021,EC04,106-021,WEEK 8,Visit outside its window
+106-022,EC02,106-022,,Age outside 18 to 75
+106-023,EC04,106-023,WEEK 8,Visit outside its window
+106-024,EC07,106-024,,Event ends before it starts
+107-002,EC10,107-002,WEEK 4,Systolic and diastolic swapped
+107-006,EC11,107-006,WEEK 4,Pounds entered as kilograms
+108-003,EC04,108-003,WEEK 8,Visit outside its window
+108-005,EC16,108-005,,Left for an adverse event that was never recorded
+108-006,EC18,108-006,WEEK 2,No lab results received
+108-007,EC04,108-007,WEEK 8,Visit outside its window
+108-009,EC08,108-009,,Marked recovered with no end date
+108-013,EC09,108-013,,Serious event with no causality
+109-002,EC15,109-002,,Randomization date differs between systems
+109-005,EC10,109-005,WEEK 2,Systolic and diastolic swapped
+109-007,EC15,109-007,,Dose given is not the dose assigned
+109-010,EC12,109-010,WEEK 2,Two results for one test
+110-003,EC03,110-003,,First dose before randomization
+110-006,EC07,110-006,,Event ends before it starts
+110-007,EC16,110-007,,Left for an adverse event that was never recorded
+110-010,EC01,110-010,,Consent dated after screening
+110-013,EC04,110-013,WEEK 8,Visit outside its window
+110-017,EC02,110-017,,Age outside 18 to 75
+110-018,EC14,110-018,WEEK 8,High ALT with no adverse event

@@ -1,0 +1,181 @@
+USUBJID,site,study_status,open_queries,lock_status
+PSO201-101-001,101,COMPLETED,1,Waiting on queries
+PSO201-101-002,101,COMPLETED,1,Waiting on queries
+PSO201-101-003,101,On treatment,1,Still in study
+PSO201-101-004,101,COMPLETED,0,Ready to lock
+PSO201-101-005,101,COMPLETED,0,Ready to lock
+PSO201-101-006,101,COMPLETED,0,Ready to lock
+PSO201-101-007,101,On treatment,0,Still in study
+PSO201-101-008,101,On treatment,0,Still in study
+PSO201-101-009,101,ADVERSE EVENT,0,Ready to lock
+PSO201-101-010,101,SCREEN FAILURE,0,Ready to lock
+PSO201-101-011,101,WITHDRAWAL BY SUBJECT,1,Waiting on queries
+PSO201-101-012,101,COMPLETED,0,Ready to lock
+PSO201-101-013,101,COMPLETED,0,Ready to lock
+PSO201-101-014,101,SCREEN FAILURE,0,Ready to lock
+PSO201-101-015,101,COMPLETED,0,Ready to lock
+PSO201-101-016,101,COMPLETED,0,Ready to lock
+PSO201-101-017,101,SCREEN FAILURE,0,Ready to lock
+PSO201-101-018,101,COMPLETED,1,Waiting on queries
+PSO201-101-019,101,SCREEN FAILURE,0,Ready to lock
+PSO201-101-020,101,COMPLETED,0,Ready to lock
+PSO201-101-021,101,SCREEN FAILURE,0,Ready to lock
+PSO201-101-022,101,On treatment,1,Still in study
+PSO201-101-023,101,COMPLETED,1,Waiting on queries
+PSO201-101-024,101,On treatment,1,Still in study
+PSO201-101-025,101,COMPLETED,1,Waiting on queries
+PSO201-101-026,101,COMPLETED,0,Ready to lock
+PSO201-102-001,102,On treatment,0,Still in study
+PSO201-102-002,102,COMPLETED,1,Waiting on queries
+PSO201-102-003,102,COMPLETED,1,Waiting on queries
+PSO201-102-004,102,On treatment,1,Still in study
+PSO201-102-005,102,COMPLETED,0,Ready to lock
+PSO201-102-006,102,COMPLETED,0,Ready to lock
+PSO201-102-007,102,SCREEN FAILURE,0,Ready to lock
+PSO201-102-008,102,COMPLETED,0,Ready to lock
+PSO201-102-009,102,SCREEN FAILURE,0,Ready to lock
+PSO201-102-010,102,COMPLETED,1,Waiting on queries
+PSO201-102-011,102,On treatment,1,Still in study
+PSO201-102-012,102,COMPLETED,1,Waiting on queries
+PSO201-102-013,102,SCREEN FAILURE,0,Ready to lock
+PSO201-102-014,102,COMPLETED,0,Ready to lock
+PSO201-102-015,102,On treatment,0,Still in study
+PSO201-102-016,102,On treatment,1,Still in study
+PSO201-102-017,102,COMPLETED,1,Waiting on queries
+PSO201-102-018,102,On treatment,1,Still in study
+PSO201-103-001,103,COMPLETED,1,Waiting on queries
+PSO201-103-002,103,On treatment,0,Still in study
+PSO201-103-003,103,On treatment,1,Still in study
+PSO201-103-004,103,WITHDRAWAL BY SUBJECT,1,Waiting on queries
+PSO201-103-005,103,On treatment,0,Still in study
+PSO201-103-006,103,LACK OF EFFICACY,0,Ready to lock
+PSO201-103-007,103,COMPLETED,0,Ready to lock
+PSO201-103-008,103,COMPLETED,1,Waiting on queries
+PSO201-103-009,103,COMPLETED,1,Waiting on queries
+PSO201-103-010,103,COMPLETED,1,Waiting on queries
+PSO201-103-011,103,COMPLETED,1,Waiting on queries
+PSO201-103-012,103,LOST TO FOLLOW-UP,1,Waiting on queries
+PSO201-103-013,103,COMPLETED,1,Waiting on queries
+PSO201-103-014,103,COMPLETED,1,Waiting on queries
+PSO201-103-015,103,COMPLETED,1,Waiting on queries
+PSO201-103-016,103,SCREEN FAILURE,0,Ready to lock
+PSO201-103-017,103,WITHDRAWAL BY SUBJECT,0,Ready to lock
+PSO201-103-018,103,COMPLETED,1,Waiting on queries
+PSO201-103-019,103,SCREEN FAILURE,0,Ready to lock
+PSO201-103-020,103,On treatment,1,Still in study
+PSO201-103-021,103,On treatment,1,Still in study
+PSO201-103-022,103,COMPLETED,1,Waiting on queries
+PSO201-104-001,104,COMPLETED,1,Waiting on queries
+PSO201-104-002,104,SCREEN FAILURE,0,Ready to lock
+PSO201-104-003,104,COMPLETED,0,Ready to lock
+PSO201-104-004,104,COMPLETED,1,Waiting on queries
+PSO201-104-005,104,ADVERSE EVENT,3,Waiting on queries
+PSO201-104-006,104,COMPLETED,0,Ready to lock
+PSO201-104-007,104,SCREEN FAILURE,0,Ready to lock
+PSO201-104-008,104,COMPLETED,0,Ready to lock
+PSO201-104-009,104,COMPLETED,0,Ready to lock
+PSO201-104-010,104,COMPLETED,0,Ready to lock
+PSO201-104-011,104,On treatment,1,Still in study
+PSO201-104-012,104,COMPLETED,0,Ready to lock
+PSO201-104-013,104,COMPLETED,0,Ready to lock
+PSO201-104-014,104,COMPLETED,0,Ready to lock
+PSO201-105-001,105,On treatment,0,Still in study
+PSO201-105-002,105,COMPLETED,1,Waiting on queries
+PSO201-105-003,105,COMPLETED,0,Ready to lock
+PSO201-105-004,105,COMPLETED,0,Ready to lock
+PSO201-105-005,105,On treatment,0,Still in study
+PSO201-105-006,105,COMPLETED,0,Ready to lock
+PSO201-105-007,105,COMPLETED,0,Ready to lock
+PSO201-105-008,105,On treatment,1,Still in study
+PSO201-105-009,105,COMPLETED,0,Ready to lock
+PSO201-105-010,105,COMPLETED,0,Ready to lock
+PSO201-105-011,105,COMPLETED,3,Waiting on queries
+PSO201-105-012,105,WITHDRAWAL BY SUBJECT,1,Waiting on queries
+PSO201-105-013,105,COMPLETED,0,Ready to lock
+PSO201-105-014,105,COMPLETED,1,Waiting on queries
+PSO201-105-015,105,On treatment,1,Still in study
+PSO201-105-016,105,On treatment,1,Still in study
+PSO201-105-017,105,COMPLETED,0,Ready to lock
+PSO201-105-018,105,On treatment,0,Still in study
+PSO201-105-019,105,On treatment,0,Still in study
+PSO201-105-020,105,On treatment,0,Still in study
+PSO201-106-001,106,COMPLETED,1,Waiting on queries
+PSO201-106-002,106,SCREEN FAILURE,0,Ready to lock
+PSO201-106-003,106,On treatment,1,Still in study
+PSO201-106-004,106,SCREEN FAILURE,0,Ready to lock
+PSO201-106-005,106,SCREEN FAILURE,0,Ready to lock
+PSO201-106-006,106,COMPLETED,1,Waiting on queries
+PSO201-106-007,106,COMPLETED,1,Waiting on queries
+PSO201-106-008,106,SCREEN FAILURE,0,Ready to lock
+PSO201-106-009,106,COMPLETED,1,Waiting on queries
+PSO201-106-010,106,COMPLETED,1,Waiting on queries
+PSO201-106-011,106,COMPLETED,1,Waiting on queries
+PSO201-106-012,106,COMPLETED,3,Waiting on queries
+PSO201-106-013,106,COMPLETED,1,Waiting on queries
+PSO201-106-014,106,COMPLETED,1,Waiting on queries
+PSO201-106-015,106,On treatment,1,Still in study
+PSO201-106-016,106,SCREEN FAILURE,0,Ready to lock
+PSO201-106-017,106,COMPLETED,1,Waiting on queries
+PSO201-106-018,106,SCREEN FAILURE,0,Ready to lock
+PSO201-106-019,106,COMPLETED,1,Waiting on queries
+PSO201-106-020,106,COMPLETED,1,Waiting on queries
+PSO201-106-021,106,On treatment,1,Still in study
+PSO201-106-022,106,On treatment,1,Still in study
+PSO201-106-023,106,On treatment,1,Still in study
+PSO201-106-024,106,COMPLETED,1,Waiting on queries
+PSO201-107-001,107,On treatment,0,Still in study
+PSO201-107-002,107,On treatment,1,Still in study
+PSO201-107-003,107,COMPLETED,0,Ready to lock
+PSO201-107-004,107,On treatment,0,Still in study
+PSO201-107-005,107,COMPLETED,0,Ready to lock
+PSO201-107-006,107,COMPLETED,1,Waiting on queries
+PSO201-107-007,107,COMPLETED,0,Ready to lock
+PSO201-107-008,107,SCREEN FAILURE,0,Ready to lock
+PSO201-107-009,107,SCREEN FAILURE,0,Ready to lock
+PSO201-107-010,107,COMPLETED,0,Ready to lock
+PSO201-107-011,107,On treatment,0,Still in study
+PSO201-107-012,107,COMPLETED,0,Ready to lock
+PSO201-108-001,108,SCREEN FAILURE,0,Ready to lock
+PSO201-108-002,108,COMPLETED,0,Ready to lock
+PSO201-108-003,108,COMPLETED,1,Waiting on queries
+PSO201-108-004,108,COMPLETED,0,Ready to lock
+PSO201-108-005,108,ADVERSE EVENT,1,Waiting on queries
+PSO201-108-006,108,On treatment,1,Still in study
+PSO201-108-007,108,COMPLETED,1,Waiting on queries
+PSO201-108-008,108,SCREEN FAILURE,0,Ready to lock
+PSO201-108-009,108,On treatment,1,Still in study
+PSO201-108-010,108,COMPLETED,0,Ready to lock
+PSO201-108-011,108,On treatment,0,Still in study
+PSO201-108-012,108,COMPLETED,0,Ready to lock
+PSO201-108-013,108,COMPLETED,1,Waiting on queries
+PSO201-108-014,108,On treatment,0,Still in study
+PSO201-108-015,108,COMPLETED,0,Ready to lock
+PSO201-108-016,108,COMPLETED,0,Ready to lock
+PSO201-109-001,109,On treatment,0,Still in study
+PSO201-109-002,109,COMPLETED,1,Waiting on queries
+PSO201-109-003,109,COMPLETED,0,Ready to lock
+PSO201-109-004,109,SCREEN FAILURE,0,Ready to lock
+PSO201-109-005,109,On treatment,1,Still in study
+PSO201-109-006,109,On treatment,0,Still in study
+PSO201-109-007,109,COMPLETED,1,Waiting on queries
+PSO201-109-008,109,SCREEN FAILURE,0,Ready to lock
+PSO201-109-009,109,COMPLETED,0,Ready to lock
+PSO201-109-010,109,On treatment,1,Still in study
+PSO201-110-001,110,WITHDRAWAL BY SUBJECT,0,Ready to lock
+PSO201-110-002,110,COMPLETED,0,Ready to lock
+PSO201-110-003,110,COMPLETED,1,Waiting on queries
+PSO201-110-004,110,SCREEN FAILURE,0,Ready to lock
+PSO201-110-005,110,COMPLETED,0,Ready to lock
+PSO201-110-006,110,COMPLETED,1,Waiting on queries
+PSO201-110-007,110,ADVERSE EVENT,1,Waiting on queries
+PSO201-110-008,110,COMPLETED,0,Ready to lock
+PSO201-110-009,110,On treatment,0,Still in study
+PSO201-110-010,110,COMPLETED,1,Waiting on queries
+PSO201-110-011,110,On treatment,0,Still in study
+PSO201-110-012,110,COMPLETED,0,Ready to lock
+PSO201-110-013,110,On treatment,1,Still in study
+PSO201-110-014,110,SCREEN FAILURE,0,Ready to lock
+PSO201-110-015,110,COMPLETED,0,Ready to lock
+PSO201-110-016,110,COMPLETED,0,Ready to lock
+PSO201-110-017,110,On treatment,1,Still in study
+PSO201-110-018,110,COMPLETED,1,Waiting on queries

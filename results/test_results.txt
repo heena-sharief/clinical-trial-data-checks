@@ -1,0 +1,2 @@
+With errors: 4344 planted, 0 missed, 0 false alarms
+Without errors: 0 false alarms

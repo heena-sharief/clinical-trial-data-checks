@@ -1,0 +1,9 @@
+test,problems
+Form rows lost or added in mapping,0
+Subject appears twice in DM,0
+Sequence number repeated within a subject,0
+Study day of 0,0
+Date that could not be read,0
+Adverse event term with no standard term,0
+"Randomized subject with no arm, or no reason for a blank arm",0
+More than one baseline value for a vital sign,0

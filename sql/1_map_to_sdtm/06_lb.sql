@@ -1,0 +1,29 @@
+-- LB: Laboratory results. These come from the central lab, not from the site's forms.
+
+CREATE TABLE lb AS
+WITH labs AS (
+    SELECT l.*, l.rowid AS line, dm.STUDYID AS study, dm.USUBJID, dm.RFSTDTC
+    FROM lab_results l
+    JOIN dm ON dm.SUBJID = l.SUBJID
+),
+baseline AS (
+    SELECT USUBJID, LBTESTCD, MAX(LBDT) AS LBDT
+    FROM labs
+    WHERE LBDT <= RFSTDTC
+    GROUP BY USUBJID, LBTESTCD
+)
+SELECT l.study AS STUDYID, 'LB' AS DOMAIN, l.USUBJID,
+       ROW_NUMBER() OVER (PARTITION BY l.USUBJID ORDER BY l.VISITNUM, l.line) AS LBSEQ,
+       l.LBTESTCD,
+       CASE l.LBTESTCD WHEN 'ALT' THEN 'Alanine Aminotransferase' WHEN 'AST' THEN 'Aspartate Aminotransferase'
+                       WHEN 'BILI' THEN 'Bilirubin' WHEN 'CREAT' THEN 'Creatinine' WHEN 'HGB' THEN 'Hemoglobin' END AS LBTEST,
+       CASE WHEN l.LBTESTCD = 'HGB' THEN 'HEMATOLOGY' ELSE 'CHEMISTRY' END AS LBCAT,
+       CAST(l.LBORRES AS TEXT) AS LBORRES, l.LBORRESU, l.LBORNRLO, l.LBORNRHI,
+       CAST(l.LBORRES AS TEXT) AS LBSTRESC, l.LBORRES AS LBSTRESN, l.LBORRESU AS LBSTRESU,
+       l.LBORNRLO AS LBSTNRLO, l.LBORNRHI AS LBSTNRHI,
+       CASE WHEN l.LBORRES > l.LBORNRHI THEN 'HIGH' WHEN l.LBORRES < l.LBORNRLO THEN 'LOW' ELSE 'NORMAL' END AS LBNRIND,
+       CASE WHEN b.LBDT IS NOT NULL THEN 'Y' END AS LBLOBXFL,
+       l.VISITNUM, l.VISIT, l.LBDT AS LBDTC,
+       CAST(julianday(l.LBDT) - julianday(l.RFSTDTC) + (l.LBDT >= l.RFSTDTC) AS INTEGER) AS LBDY
+FROM labs l
+LEFT JOIN baseline b ON b.USUBJID = l.USUBJID AND b.LBTESTCD = l.LBTESTCD AND b.LBDT = l.LBDT;
